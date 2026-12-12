@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="Activity"><title>Activity</title><style>
+.se { font-family: Georgia,'Iowan Old Style','Times New Roman',serif; } .sa { font-family: 'Inter','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif; } .mo { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style><rect width="1000" height="110" rx="14" fill="#121214"/><g transform="translate(24,0) scale(.952,1)"><text class="sa" x="2" y="34" font-size="14" fill="#ff4d1a">03</text><text class="se" x="0" y="86" font-size="46" fill="#ededee" letter-spacing="-1.2">Activity</text><text class="sa" x="1000" y="86" font-size="14" fill="#8e8e96" text-anchor="end">Contribution graph</text><line x1="0" y1="104" x2="1000" y2="104" stroke="#ededee" stroke-width="1.5"/></g></svg>
